@@ -22,10 +22,10 @@
    Если установлен uv, то:
    ```bash
    uv sync
-3. **Получите API-ключ на сайте https://aistudio.google.com/api-keys
-4. **Создайте .env файл и добавьте ключ туда, как .env.example
-5. Запустите backend
+3. **Получите API-ключ на сайте https://aistudio.google.com/api-keys**
+4. **Создайте .env файл и добавьте ключ туда, как .env.example**
+5. **Запустите backend**
     ```bash
    uvicorn main:app --reload
-6. Запустите frontend через LiveServer в VSCode или в PyCharm
+6. **Запустите frontend через LiveServer в VSCode или в PyCharm**
 7. ### Done✅ 
