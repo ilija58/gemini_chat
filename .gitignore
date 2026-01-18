@@ -1,0 +1,7 @@
+.env
+
+.idea
+.venv
+__pycache__/
+
+ai_chat.db
